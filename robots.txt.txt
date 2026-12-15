@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://colt8920-coder.github.io/Armarez/sitemap.xml
